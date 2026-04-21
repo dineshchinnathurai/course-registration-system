@@ -4,7 +4,6 @@ import "./EnrolledStudents.css";
 function EnrolledStudents() {
     const [students, setStudents] = useState([]);
     useEffect(() => {
-        15
         axios.get("http://localhost:8080/students")
             .then((response) => {
                 setStudents(response.data);
